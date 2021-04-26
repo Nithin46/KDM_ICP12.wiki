@@ -54,7 +54,7 @@ Summary() function will give the information about the model.
 ![](https://github.com/Nithin46/KDM_ICP12/blob/main/Documents/13.png)
 ![](https://github.com/Nithin46/KDM_ICP12/blob/main/Documents/14.png)
 
-### D. Video Link: 
+### D. Video Link: https://youtu.be/CnP9Dlqgykc
 
 ### E. Conclusion:
 **i. What you have learned from the ICP** - In this ICP, I have learned how to build a basic LMTS model and finding the Accuracy of the model & predicting the future data.
