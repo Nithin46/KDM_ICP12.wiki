@@ -1,8 +1,8 @@
 ### A. Description About the ICP:
-This ICP is all about the implementation of the basic LMTS model for time series data.
+This ICP is all about the implementation of the basic LSTM (Long Short-Term Memory network) model for time series data.
 
 ### B. Objective:
-The main objective of this assignment is to implement a LMTS model with a time series dataset and find the accuracy of it & predict the future information based on the present data.
+The main objective of this assignment is to implement an LSTM model with a time series dataset and find the accuracy of it & predict the future information based on the present data.
 
 ### C. Design Implementation:
 First, I'm importing all the required libraries to build the model.
@@ -14,7 +14,7 @@ For this task, I have considered the Airline passengers series data.
 
 ![](https://github.com/Nithin46/KDM_ICP12/blob/main/Documents/2.png)
 
-The below plot shows the data of number of passengers w.r.to the time.
+The below plot shows the data of the number of passengers w.r.to the time.
   
 ![](https://github.com/Nithin46/KDM_ICP12/blob/main/Documents/3.png)
 
@@ -22,7 +22,7 @@ LSTMs are sensitive to the scale of the input data, specifically when the sigmoi
 
 ![](https://github.com/Nithin46/KDM_ICP12/blob/main/Documents/4.png)
 
-In next step, I am dividing the whole data into 2 parts i.e Training and Testing data.
+In the next step, I am dividing the whole data into 2 parts i.e Training and Testing data.
 
 ![](https://github.com/Nithin46/KDM_ICP12/blob/main/Documents/5.png)
 
@@ -54,7 +54,7 @@ Summary() function will give the information about the model.
 ![](https://github.com/Nithin46/KDM_ICP12/blob/main/Documents/13.png)
 ![](https://github.com/Nithin46/KDM_ICP12/blob/main/Documents/14.png)
 
-### D. Video Link: https://youtu.be/HQvp63OTICY
+### D. Video Link: 
 
 ### E. Conclusion:
 **i. What you have learned from the ICP** - In this ICP, I have learned how to build a basic LMTS model and finding the Accuracy of the model & predicting the future data.
